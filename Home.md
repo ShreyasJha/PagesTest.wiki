@@ -2,7 +2,6 @@ Welcome to the PagesTest wiki!
 # Test
 ***
 
-# Intro
 **Bold**
 _Italics_
 `Code`
